@@ -1,0 +1,280 @@
+{
+  "results": {
+    "bm25": {
+      "target_symbol_at_1": 3,
+      "answerable_cases": 8,
+      "correct_abstentions": 4,
+      "unanswerable_cases": 4
+    },
+    "bm25_plus_symbol": {
+      "target_symbol_at_1": 8,
+      "answerable_cases": 8,
+      "correct_abstentions": 4,
+      "unanswerable_cases": 4
+    }
+  },
+  "details": [
+    {
+      "mode": "bm25",
+      "question": "Where is refund_window_open?",
+      "expected_path": "billing.py",
+      "expected_symbol": "refund_window_open",
+      "top_path": "WORKFLOWS.md",
+      "top_symbol": "Billing references",
+      "status": "grounded",
+      "passed": false
+    },
+    {
+      "mode": "bm25",
+      "question": "What does refund_amount_cents do?",
+      "expected_path": "billing.py",
+      "expected_symbol": "refund_amount_cents",
+      "top_path": "WORKFLOWS.md",
+      "top_symbol": "Billing references",
+      "status": "grounded",
+      "passed": false
+    },
+    {
+      "mode": "bm25",
+      "question": "Explain settlement_retry_delay_seconds",
+      "expected_path": "billing.py",
+      "expected_symbol": "settlement_retry_delay_seconds",
+      "top_path": "billing.py",
+      "top_symbol": "settlement_retry_delay_seconds",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25",
+      "question": "What is shipping_rate_cents?",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "shipping_rate_cents",
+      "top_path": "WORKFLOWS.md",
+      "top_symbol": "Fulfillment references",
+      "status": "grounded",
+      "passed": false
+    },
+    {
+      "mode": "bm25",
+      "question": "Explain next_shipment_state",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "next_shipment_state",
+      "top_path": "WORKFLOWS.md",
+      "top_symbol": "Fulfillment references",
+      "status": "grounded",
+      "passed": false
+    },
+    {
+      "mode": "bm25",
+      "question": "Where is label_reprint_allowed?",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "label_reprint_allowed",
+      "top_path": "fulfillment.py",
+      "top_symbol": "label_reprint_allowed",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25",
+      "question": "What is the expedited shipping rate?",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "shipping_rate_cents",
+      "top_path": "WORKFLOWS.md",
+      "top_symbol": "Fulfillment references",
+      "status": "grounded",
+      "passed": false
+    },
+    {
+      "mode": "bm25",
+      "question": "Explain the delivery_scan event",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "next_shipment_state",
+      "top_path": "fulfillment.py",
+      "top_symbol": "next_shipment_state",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25",
+      "question": "What is the kubernetes pod autoscaling threshold?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25",
+      "question": "How are Redis snapshots uploaded?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25",
+      "question": "Where can I tune GPU tensor parallelism?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25",
+      "question": "Which OAuth token issuer validates SAML?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Where is refund_window_open?",
+      "expected_path": "billing.py",
+      "expected_symbol": "refund_window_open",
+      "top_path": "billing.py",
+      "top_symbol": "refund_window_open",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "What does refund_amount_cents do?",
+      "expected_path": "billing.py",
+      "expected_symbol": "refund_amount_cents",
+      "top_path": "billing.py",
+      "top_symbol": "refund_amount_cents",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Explain settlement_retry_delay_seconds",
+      "expected_path": "billing.py",
+      "expected_symbol": "settlement_retry_delay_seconds",
+      "top_path": "billing.py",
+      "top_symbol": "settlement_retry_delay_seconds",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "What is shipping_rate_cents?",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "shipping_rate_cents",
+      "top_path": "fulfillment.py",
+      "top_symbol": "shipping_rate_cents",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Explain next_shipment_state",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "next_shipment_state",
+      "top_path": "fulfillment.py",
+      "top_symbol": "next_shipment_state",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Where is label_reprint_allowed?",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "label_reprint_allowed",
+      "top_path": "fulfillment.py",
+      "top_symbol": "label_reprint_allowed",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "What is the expedited shipping rate?",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "shipping_rate_cents",
+      "top_path": "fulfillment.py",
+      "top_symbol": "shipping_rate_cents",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Explain the delivery_scan event",
+      "expected_path": "fulfillment.py",
+      "expected_symbol": "next_shipment_state",
+      "top_path": "fulfillment.py",
+      "top_symbol": "next_shipment_state",
+      "status": "grounded",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "What is the kubernetes pod autoscaling threshold?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "How are Redis snapshots uploaded?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Where can I tune GPU tensor parallelism?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    },
+    {
+      "mode": "bm25_plus_symbol",
+      "question": "Which OAuth token issuer validates SAML?",
+      "expected_path": null,
+      "expected_symbol": null,
+      "top_path": null,
+      "top_symbol": null,
+      "status": "abstain",
+      "passed": true
+    }
+  ],
+  "unanswerable_overlap_challenge": {
+    "abstained": 2,
+    "cases": 4,
+    "details": [
+      {
+        "question": "Which Kafka consumer calls shipping_rate_cents?",
+        "status": "abstain"
+      },
+      {
+        "question": "How does Redis persist label_reprint_allowed?",
+        "status": "abstain"
+      },
+      {
+        "question": "Does expedited shipping rate reimburse carriers?",
+        "status": "grounded"
+      },
+      {
+        "question": "How many days after pickup is the refund window?",
+        "status": "grounded"
+      }
+    ]
+  }
+}
